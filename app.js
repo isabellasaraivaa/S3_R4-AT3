@@ -45,4 +45,4 @@ app.get("/calculadora", (req, res) =>{ //entrai os parametros usando req.query
 
 app.listen(PORT, () => {
     console.log(`Servidor rodando em porta ${PORT}`)
-});
+}); 
